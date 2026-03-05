@@ -1,0 +1,6 @@
+.venv
+.vscode
+.env
+.python-version
+notebooks
+research_db.json
